@@ -1,15 +1,8 @@
 <h1 align="center">Tecnologías Front-end</h1>
 
 Oasis utiliza las siguientes tecnologías front-end:
-
-<!--
 <p align="left">
-  <img src="https://img.shields.io/badge/-Next.js-000?logo=next.js&logoColor=white" alt="Next.js" height="40"> AQUI COLOCAR VITE-->
-
-Un marco de trabajo de React para crear aplicaciones web renderizadas en el lado del servidor.
-<!--
-<p align="left">
-  <img src="https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?logo=tailwind-css&logoColor=white" alt="SASS" height="40"> -->
+  <img src="https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?logo=tailwind-css&logoColor=white" alt="SASS" height="40">
 
 Un marco de trabajo SCSS para crear interfaces de usuario responsivas y personalizables.
 
